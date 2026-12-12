@@ -1,0 +1,18 @@
+[
+ {
+  "datetime": 1797052542,
+  "type": "UNOFFICIAL",
+  "version": "24.0",
+  "files": [
+   {
+    "filename": "incremental-2.25-to-2.25.1-ota.zip",
+    "os_patch_level": "2026-12-01",
+    "os_sdk_level": 37,
+    "ota_property_files": "payload_metadata.bin:5037:1732603,payload.bin:5037:102746153,payload_properties.txt:102751248:156,apex_info.pb:2638:1737,care_map.pb:4422:568,metadata:69:815,metadata.pb:952:1638",
+    "sha256": "33af7373379ff479ca414e57ead94d0379ef9c2117adb643498d07033cada8a3",
+    "size": 102754261,
+    "url": "https://github.com/RamDll/emerald-ota/releases/download/2.25.1-test/incremental-2.25-to-2.25.1-ota.zip"
+   }
+  ]
+ }
+]
