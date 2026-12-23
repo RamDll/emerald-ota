@@ -1,17 +1,17 @@
 [
  {
-  "datetime": 1797777362,
+  "datetime": 1797975111,
   "type": "UNOFFICIAL",
   "version": "24.0",
   "files": [
    {
-    "filename": "incremental-2.25.1-to-2.26-ota.zip",
+    "filename": "lineage-24.0-2.27-emerald-signed-ota.zip",
     "os_patch_level": "2026-12-01",
     "os_sdk_level": 37,
-    "ota_property_files": "payload_metadata.bin:5033:1288194,payload.bin:5033:117348322,payload_properties.txt:117353413:156,apex_info.pb:2636:1737,care_map.pb:4420:566,metadata:69:815,metadata.pb:952:1636",
-    "sha256": "68df595c72f2bd9e9a84eb547638b31c6bfe236486086a5f27631706e9c3b6d8",
-    "size": 117356426,
-    "url": "https://github.com/RamDll/emerald-ota/releases/download/2.26/incremental-2.25.1-to-2.26-ota.zip"
+    "ota_property_files": "payload_metadata.bin:4112:151463,payload.bin:4112:1748299639,payload_properties.txt:1748303809:156,apex_info.pb:1938:1514,care_map.pb:3499:566,metadata:69:691,metadata.pb:828:1062",
+    "sha256": "abd4e2154a6a19de4d3050b3a8d110b613e37ba73de8fc267b1f68f472209fd4",
+    "size": 1748306822,
+    "url": "https://github.com/RamDll/emerald-ota/releases/download/2.27/lineage-24.0-2.27-emerald-signed-ota.zip"
    }
   ]
  }
